@@ -47,14 +47,11 @@ An interactive R Shiny application for agricultural field trial analysis, design
 
 [View Project](https://github.com/Beast-94/repository-name)
 
-Short description of what the project does.
-
 **Technologies:** R, Python, SQL
 ### 📊 Africlimate mapping
 
 [View Project](https://github.com/Beast-94/repository-name)
 
-Short description of what the project does.
 
 **Technologies:** R, Python, SQL
 
