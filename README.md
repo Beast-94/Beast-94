@@ -1,7 +1,4 @@
 <p align="center">
-  <img src="banner.svg" alt="Field Trial Analyzer" width="100%">
-</p>
-<p align="center">
   <img src="assets/banner.svg" width="100%" alt="Adrian Mating'i Kimani: machine learning, plant breeding and genomics">
 </p>
 
