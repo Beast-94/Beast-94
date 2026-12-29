@@ -47,12 +47,14 @@ An interactive R Shiny application for agricultural field trial analysis, design
 
 [View Project](https://github.com/Beast-94/repository-name)
 
+Financial array for SHFs and other businesses....under construction
+
 **Technologies:** R, Python, SQL
 ### 📊 Africlimate mapping
 
 [View Project](https://github.com/Beast-94/repository-name)
 
-
+Building Africas climate......2027 ready
 **Technologies:** R, Python, SQL
 
 ---
