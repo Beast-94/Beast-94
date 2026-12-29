@@ -54,7 +54,8 @@ Financial array for SHFs and other businesses....under construction
 
 [View Project](https://github.com/Beast-94/repository-name)
 
-Building Africas climate......2027 ready
+Building Africas climate......2027 (loading)
+
 **Technologies:** R, Python, SQL
 
 ---
