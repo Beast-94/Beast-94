@@ -224,7 +224,7 @@
 <g style="animation-delay:-4.4s" class="tw"><line x1="382" x2="382" y1="358.3" y2="345.7" stroke="#5d6b85"/><circle cx="382" cy="358.3" r="3" fill="#8fe388"/><circle cx="382" cy="345.7" r="3" fill="#ffb45a"/></g>
 <g style="animation-delay:-4.6s" class="tw"><line x1="397" x2="397" y1="350.8" y2="353.2" stroke="#5d6b85"/><circle cx="397" cy="350.8" r="3" fill="#8fe388"/><circle cx="397" cy="353.2" r="3" fill="#ffb45a"/></g>
 <g class="s" fill="#f4efe6">
-<text x="52" y="108" font-size="46" font-weight="300" letter-spacing="1">Adrian Mating’i</text>
+<text x="52" y="108" font-size="46" font-weight="700" letter-spacing="1">Adrian Mating’i</text>
 <text x="52" y="162" font-size="46" font-weight="700" letter-spacing="1">Kimani</text>
 <text x="52" y="212" font-size="19">Plant breeder and quantitative geneticist</text>
 <text x="52" y="242" font-size="16" fill="#ffcf8f">Machine learning, plant breeding, genomics</text>
