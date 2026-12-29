@@ -15,11 +15,7 @@ Habari yako! Plants are my thing. I'm a plant breeder and quantitative geneticis
 ## My projects
 
 <a href="https://github.com/Beast-94/field-trial-analyzer"><img src="assets/card-field-trial.svg" width="560" alt="Field Trial Analyzer"></a>
-<p align="center">
-  <a href="https://github.com/Beast-94/field-trial-analyzer">
-    <img src="https://raw.githubusercontent.com/Beast-94/field-trial-analyzer/main/banner.svg" alt="Field Trial Analyzer Banner" width="100%">
-  </a>
-</p>
+
 ## Tools
 
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
