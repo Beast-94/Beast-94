@@ -10,7 +10,7 @@
 
 ## About me
 
-Habari yako! Plants are my thing. I'm a plant breeder and quantitative geneticist with an MSc in Plant Breeding and Molecular Biology from Kenyatta University. I work on spatial-temporal, data and genomic analyses (GBS, SNPs, GWAS, bioinformatics), along with code and climate and crop modelling. Let's get in touch.
+Habari yako! Plants are my thing. I'm a plant breeder and quantitative geneticist with an MSc in Plant Breeding and Molecular Biology from Kenyatta University. I work on spatial-temporal, data and genomic analyses (GBS, SNPs, GWAS, bioinformatics), along with coding, climate and crop modelling. Let's get in touch😎.
 
 ## My projects
 
