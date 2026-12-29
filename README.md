@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Adrian Mating'i Kimani: machine learning, plant breeding and genomics">
-</p>
-
-<p align="center">
   <a href="https://orcid.org/0009-0004-6774-7376"><img src="https://img.shields.io/badge/ORCID-0009--0004--6774--7376-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="mailto:kimaniadrian@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-1F5A42?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Nairobi-Kenya-2B1834?style=for-the-badge" alt="Nairobi, Kenya">
