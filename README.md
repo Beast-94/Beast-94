@@ -23,6 +23,16 @@ An interactive R Shiny application for agricultural field trial analysis, design
 - Heritability estimation
 - Selection differential visualization
 
+### 📊 Project Name
+
+[View Project](https://github.com/Beast-94/repository-name)
+
+Short description of what the project does.
+
+**Technologies:** R, Python, SQL
+
+---
+
 **Technologies**
 
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
